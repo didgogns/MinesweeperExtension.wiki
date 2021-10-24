@@ -2,4 +2,4 @@
 
 Probablity: x.x%
 
-Click lower right corner
+Click (16,1) or lower right corner
