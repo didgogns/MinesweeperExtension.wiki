@@ -5,7 +5,7 @@ Probability: 39.2%
 Winrate: 33.4%
 
 
-![Corner 1, Corner 1](https://imgur.com/i63SJcu)
+![Corner 1, Corner 1](https://i.imgur.com/i63SJcu.png)
 
 Probability: 12.2%
 
