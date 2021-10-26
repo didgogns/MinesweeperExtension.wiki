@@ -10,8 +10,6 @@ Probability: 12.2%
 
 Winrate: 34.3%
 
-Click (29, 0)
-
 ![Corner 2](https://i.imgur.com/a8ifQLR.png)
 
 Probability: 10.1%
